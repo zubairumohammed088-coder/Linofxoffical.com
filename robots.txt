@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lino-fx-official.onrender.com/sitemap.xml
